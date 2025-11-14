@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PERPUSTAKAAN AKSARA KATA</title>
+  <link rel="stylesheet" href="style.css">
+</head> 
+<body>
+  <!-- Header / Navbar -->
+  <header>
+    <div class="logo">
+        <img src="image/image-removebg-preview (4).png">
+         PERPUSTAKAAN AKSARA KATA</div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Beranda</a></li>
+        <li><a href="Tentang Kami.html">Tentang Kami</a></li>
+        <li><a href="Koleksi.html">Koleksi</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="informasi.html">Informasi</a></li>
+        <li><a href="account.html">Account</a></li>
+      </ul>
+    </nav>
+    <div class="account">
+      <button class="login-btn" onclick="bukaPopup()">Login</button>
+      <input type="text" placeholder="Search...">
+    </div>
+<div id="popupLogin" class="popup">
+    
+  <div class="popup-content">
+    <button class="close-btn" onclick="tutupPopup()">X</button>
+    <h3>Form Login</h3>
+    <form>
+      <input type="text" placeholder="Username" required><br>
+      <input type="password" placeholder="Password" required><br>
+      <button type="submit" class="login-submit">Login</button>
+    </form>
+    <p>Belum punya akun? <a href="#">Daftar</a></p>
+  </div>
+</div>
+<script>
+    function bukaPopup() {
+      document.getElementById("popupLogin").style.display = "block";
+    }
+
+    function tutupPopup() {
+      document.getElementById("popupLogin").style.display = "none";
+    }
+
+    window.onclick = function(event) {
+      const popup = document.getElementById("popupLogin");
+      if (event.target === popup) {
+        popup.style.display = "none";
+      }
+    }
+  </script>
+  </header>
+
+  <!-- BANNER -->
+  
+  <section class="banner">
+    <img src="image/GAMBAR 3.webp" alt="Perpustakaan">
+    <div class="banner-text">
+      <h1>PERPUSTAKAAN<br>AKSARA KATA</h1>
+      <p>
+        Perpustakaan adalah ruang yang menenun aksara menjadi cerita, 
+        tempat imajinasi tumbuh dan pengetahuan bersemi. 
+        Di balik heningnya rak-rak buku, kita menemukan semesta yang tak terbatas, 
+        yang mengajarkan arti pulang pada kata-kata.
+      </p>
+    </div>
+  </section>
+
+<section class="welcome">
+  <div class="welcome-text">
+    <h1>Selamat Datang di <br> <span>Aksara Kata e-Library</span></h1>
+    <p>
+      Perpustakaan Aksara Kata hadir sebagai teman perjalanan intelektual dan rumah bagi imajinasi. 
+      Dengan fitur-fitur yang ramah dan mudah dijelajahi, kamu bisa menemukan koleksi buku, referensi digital, 
+      hingga ruang nyaman yang mendukung aktivitas membaca dan menulis. 
+      Selamat menyusuri jejak aksara, semoga setiap halaman yang terbuka menjadi cahaya baru dalam perjalananmu.
+    </p>
+  </div>
+  
+  <div class="welcome-media">
+  <iframe width="100%" height="315"
+         src="https://www.youtube.com/embed/2ZNGNtJYQ6k?list=RD2ZNGNtJYQ6k"
+    title="YouTube video player"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen
+    style="border-radius:15px;">
+  </iframe>
+</div>
+</section>
+
+<section class="content">
+  <div class="news-updates">
+    <h2>📰 News & Updates</h2>
+    <div id="news-list"></div>
+  </div>
+
+  <div class="announcements">
+    <h2>📢 Pengumuman</h2>
+    <div id="announcement-list"></div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+
+<!-- Footer -->
+  <footer>
+    <p>Jl. Tentara Pelajar No. 2, Salatiga - (0298) 123456 - Email: library@uin-salatiga.ac.id</p>
+    <p>© Hak Cipta 2022 - Perpustakaan Universitas Islam Negeri Salatiga</p>
+  </footer>
+  
+</body>
+</html>

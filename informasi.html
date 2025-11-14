@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PERPUSTAKAAN AKSARA KATA</title>
+  <link rel="stylesheet" href="style.css">
+</head> 
+<body>
+  <!-- Header / Navbar -->
+  <header>
+    <div class="logo">
+        <img src="image/image-removebg-preview (4).png">
+         PERPUSTAKAAN AKSARA KATA</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="Tentang Kami.html">Tentang Kami</a></li>
+        <li><a href="Koleksi.html">Koleksi</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="informasi.html"class="active">Informasi</a></li>
+        <li><a href="account.html">Account</a></li>
+      </ul>
+    </nav>
+    <div class="account">
+      <button class="login-btn" onclick="bukaPopup()">Login</button>
+      <input type="text" placeholder="Search...">
+    </div>
+<div id="popupLogin" class="popup">
+    
+  <div class="popup-content">
+    <button class="close-btn" onclick="tutupPopup()">X</button>
+    <h3>Form Login</h3>
+    <form>
+      <input type="text" placeholder="Username" required><br>
+      <input type="password" placeholder="Password" required><br>
+      <button type="submit" class="login-submit">Login</button>
+    </form>
+    <p>Belum punya akun? <a href="#">Daftar</a></p>
+  </div>
+</div>
+<script>
+    function bukaPopup() {
+      document.getElementById("popupLogin").style.display = "block";
+    }
+
+    function tutupPopup() {
+      document.getElementById("popupLogin").style.display = "none";
+    }
+
+    window.onclick = function(event) {
+      const popup = document.getElementById("popupLogin");
+      if (event.target === popup) {
+        popup.style.display = "none";
+      }
+    }
+  </script>
+  </header>
+
+<!-- MAIN CONTENT -->
+
+  <section class="hubungi-section">
+
+    <h2>HUBUNGI KAMI</h2>
+
+    <h3 class="judul-fancy">Aksara Kata Library</h3>
+
+
+
+    <div class="container-kontak">
+
+      <!-- Form -->
+
+      <div class="saran">
+
+        <h4>Kami Menerima</h4>
+
+        <p>Saran dan Masukan</p>
+
+        <p>Kami terbuka atas kritik, saran, maupun laporan tentang pelayanan Perpustakaan Aksara Kata Library. Kirimkan saran Anda melalui alamat email di Bawah ini.</p>
+
+        <p><b>Email:</b> aksarakata@gmail.com</p>
+
+        <textarea placeholder="Tulis saran Anda di sini..."></textarea>
+
+        <button>Kirim</button>
+
+      </div>
+
+
+
+      <!-- Info -->
+
+      <div class="informasi">
+
+        <div class="card">
+
+          <img src="image/lokasi.png" alt="alamat">
+
+          <h5>Alamat</h5>
+
+          <p>Jl. Nakula Sadewa, No.20, Kota Salatiga</p>
+
+        </div>
+
+
+
+        <div class="card">
+
+          <img src="image/telpon.png" alt="telepon">
+
+          <h5>Telepon</h5>
+
+          <p>0831-2348-6976</p>
+
+        </div>
+
+
+
+        <div class="card">
+
+          <img src="image/email.png" alt="email">
+
+          <h5>E-mail</h5>
+
+          <p>aksarakata@gmail.com</p>
+
+        </div>
+
+
+
+        <div class="card">
+
+          <img src="image/jambuka.png" alt="jam buka">
+
+          <h5>Jam Buka</h5>
+
+          <p>Senin–Jumat<br>(09.00–16.00 WIB)</p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="peta">
+
+      <h4>Temukan Kami</h4>
+
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3950.0140290297183!2d110.4924!3d-7.3326!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a780c45ab4a25%3A0x2345!2sSalatiga!5e0!3m2!1sid!2sid!4v1635394738295!5m2!1sid!2sid" 
+
+      width="500" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+
+    </div>
+
+  </section>
+
+
+
+
+</div>
+<section class="content">
+  <div class="news-updates">
+    <h2>📰 News & Updates</h2>
+    <div id="news-list"></div>
+  </div>
+
+  <div class="announcements">
+    <h2>📢 Pengumuman</h2>
+    <div id="announcement-list"></div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+
+</div>
+<!-- Footer -->
+  <footer>
+    <p>Jl. Tentara Pelajar No. 2, Salatiga - (0298) 123456 - Email: library@uin-salatiga.ac.id</p>
+    <p>© Hak Cipta 2022 - Perpustakaan Universitas Islam Negeri Salatiga</p>
+  </footer>
+  
+</body>
+</html>

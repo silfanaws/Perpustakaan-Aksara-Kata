@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PERPUSTAKAAN AKSARA KATA</title>
+  <link rel="stylesheet" href="style.css">
+</head> 
+<body>
+  <!-- Header / Navbar -->
+  <header>
+    <div class="logo">
+        <img src="image/image-removebg-preview (4).png">
+         PERPUSTAKAAN AKSARA KATA</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="Tentang Kami.html">Tentang Kami</a></li>
+        <li><a href="Koleksi.html" class="active">Koleksi</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="informasi.html">Informasi</a></li>
+        <li><a href="account.html">Account</a></li>
+      </ul>
+    </nav>
+    <div class="account">
+      <button class="login-btn" onclick="bukaPopup()">Login</button>
+      <input type="text" placeholder="Search...">
+    </div>
+<div id="popupLogin" class="popup">
+    
+  <div class="popup-content">
+    <button class="close-btn" onclick="tutupPopup()">X</button>
+    <h3>Form Login</h3>
+    <form>
+      <input type="text" placeholder="Username" required><br>
+      <input type="password" placeholder="Password" required><br>
+      <button type="submit" class="login-submit">Login</button>
+    </form>
+    <p>Belum punya akun? <a href="#">Daftar</a></p>
+  </div>
+</div>
+<script>
+    function bukaPopup() {
+      document.getElementById("popupLogin").style.display = "block";
+    }
+
+    function tutupPopup() {
+      document.getElementById("popupLogin").style.display = "none";
+    }
+
+    window.onclick = function(event) {
+      const popup = document.getElementById("popupLogin");
+      if (event.target === popup) {
+        popup.style.display = "none";
+      }
+    }
+  </script>
+  </header>
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="globals.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="desktop">
+      <div class="rectangle-2"></div>
+      <div class="rectangle-3"></div>
+      <div class="rectangle-4"></div>
+      <div class="rectangle-5"></div>
+      <img class="IMG" src="image/senyum.png" />
+      <img class="IMG-wa" src="image/hedset.png" />
+      <img class="IMG-2" src="image/buku.png" />
+      <img class="IMG-3" src="image/orang.png" />
+      <div class="text-wrapper-6">2125</div>
+      <div class="text-wrapper-7">4</div>
+      <div class="text-wrapper-8">11.111</div>
+      <div class="text-wrapper-9">387</div>
+      <div class="text-wrapper-10">TOTAL KOLEKSI</div>
+      <div class="text-wrapper-11">PUSTAKAWAN</div>
+      <div class="text-wrapper-12">ANGGOTA</div>
+      <div class="text-wrapper-13">TOTAL EKSEMPLAR</div>
+      <img class="IMG-4" src="image/buku9.jpg" />
+      <img class="IMG-5" src="image/buku1.jpg" />
+      <img class="IMG-6" src="image/buku2.jpg" />
+      <img class="IMG-7" src="image/buku3.jpg" />
+      <img class="IMG-8" src="image/buku4.jpg" />
+      <img class="IMG-9" src="image/buku5.jpg" />
+      <img class="IMG-10" src="image/buku6.jpg" />
+      <img class="IMG-11" src="image/buku7.jpg" />
+      <img class="IMG-12" src="image/buku8.jpg" />
+      <img class="IMG-13" src="image/slide 1.png" />
+      <img class="IMG-14" src="image/slide.png" />
+      <div class="frame">
+        <div class="text-wrapper-14">Katalog</div>
+        <div class="text-wrapper-15">Website</div>
+      </div>
+      <div class="frame-2">
+        <div class="text-wrapper-16">Website</div>
+        <div class="text-wrapper-17">Repository</div>
+        <div class="rectangle-6"></div>
+        <img class="whatsapp-image" src="image/cari.png" />
+        <img class="IMG-15" src="image/arsip.png" />
+      </div>
+      <img class="IMG-16" src="image/website.png" />
+      <div class="text-wrapper-18">Katalog</div>
+      <div class="rectangle-7"></div>
+      <div class="frame-3"></div>
+      <div class="div-wrapper"><div class="text-wrapper-19">SEARCH</div></div>
+      <div class="frame-4"><div class="text-wrapper-20">KOLEKSI TERBARU</div></div>
+      <div class="frame-5"><div class="text-wrapper-21">TERPOPULER</div></div>
+      <div class="frame-6"><div class="text-wrapper-22">REFRENSI</div></div>
+      <div class="frame-7"><div class="text-wrapper-23">MULTIMEDIA</div></div>
+      <div class="frame-8"><div class="text-wrapper-24">TERBITAN BERKALA</div></div>
+      <div class="text-wrapper-25">PENCARIAN OPAC</div>
+      <p class="p">Kata kunci yang anda masukkan akan diarahkan ke halaman website opac.aksarakata_library</p>
+    </div>
+  </body>
+</html>
+
+
+
+</div>
+<section class="content">
+  <div class="news-updates">
+    <h2>📰 News & Updates</h2>
+    <div id="news-list"></div>
+  </div>
+
+  <div class="announcements">
+    <h2>📢 Pengumuman</h2>
+    <div id="announcement-list"></div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+
+</div>
+<!-- Footer -->
+  <footer>
+    <p>Jl. Tentara Pelajar No. 2, Salatiga - (0298) 123456 - Email: library@uin-salatiga.ac.id</p>
+    <p>© Hak Cipta 2022 - Perpustakaan Universitas Islam Negeri Salatiga</p>
+  </footer>
+  
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PERPUSTAKAAN AKSARA KATA</title>
+  <link rel="stylesheet" href="style.css">
+</head> 
+<body>
+  <!-- Header / Navbar -->
+  <header>
+    <div class="logo">
+        <img src="image/image-removebg-preview (4).png">
+         PERPUSTAKAAN AKSARA KATA</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="Tentang Kami.html"class="active">Tentang Kami</a></li>
+        <li><a href="Koleksi.html">Koleksi</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="informasi.html">Informasi</a></li>
+        <li><a href="account.html">Account</a></li>
+      </ul>
+    </nav>
+    <div class="account">
+      <button class="login-btn" onclick="bukaPopup()">Login</button>
+      <input type="text" placeholder="Search...">
+    </div>
+<div id="popupLogin" class="popup">
+    
+  <div class="popup-content">
+    <button class="close-btn" onclick="tutupPopup()">X</button>
+    <h3>Form Login</h3>
+    <form>
+      <input type="text" placeholder="Username" required><br>
+      <input type="password" placeholder="Password" required><br>
+      <button type="submit" class="login-submit">Login</button>
+    </form>
+    <p>Belum punya akun? <a href="#">Daftar</a></p>
+  </div>
+</div>
+<script>
+    function bukaPopup() {
+      document.getElementById("popupLogin").style.display = "block";
+    }
+
+    function tutupPopup() {
+      document.getElementById("popupLogin").style.display = "none";
+    }
+
+    window.onclick = function(event) {
+      const popup = document.getElementById("popupLogin");
+      if (event.target === popup) {
+        popup.style.display = "none";
+      }
+    }
+  </script>
+  </header>
+
+  <!-- BANNER -->
+  
+  <section class="banner">
+    <img src="image/GAMBAR 3.webp" alt="Perpustakaan">
+    <div class="banner-text">
+      <h1>KAMI ADALAH<br>AKSARA KATA E-LIBRARY</h1>
+      <p>
+       Hadir sebagai ruang sunyi yang meneduhkan dan sarat makna. Di tengah lingkungan yang adem dan tenang, kami menjadi tempat singgah bagi pencinta literasi, pelajar, 
+        dan siapa saja yang ingin menyelami pengetahuan dalam suasana nyaman. Lebih dari sekadar tempat membaca, Aksara Kata tumbuh sebagai ruang belajar yang hidup, 
+        dengan koleksi yang terus berkembang serta fasilitas seperti komputer, Wi-Fi, dan ruang baca yang hangat dan terbuka.
+      </p>
+    </div>
+  </section>
+
+<script src="script.js"></script>
+<section class="vmj-section">
+        <div class="vmj-container">
+
+            <!-- VISI -->
+            <div class="vmj-box">
+                <img src="image/visi.png" alt="Ikon Visi" class="vmj-icon">
+                <h3 class="vmj-title">VISI</h3>
+                <p class="vmj-text">
+                    Menjadi ruang teduh bagi jiwa dan pikiran, tempat aksara bertumbuh menjadi cahaya yang tak pernah padam.
+                </p>
+            </div>
+
+            <!-- MISI -->
+            <div class="vmj-box">
+                <img src="image/misi.png" alt="Ikon Misi" class="vmj-icon">
+                <h3 class="vmj-title">MISI</h3>
+                <p class="vmj-text">
+                    Merangkai pengetahuan, merawat imajinasi, dan menghadirkan pengalaman membaca yang hangat bagi setiap pengunjung.
+                </p>
+            </div>
+
+            <!-- TUJUAN -->
+            <div class="vmj-box">
+                <img src="image/tujuan.png" alt="Ikon Tujuan" class="vmj-icon">
+                <h3 class="vmj-title">TUJUAN</h3>
+                <p class="vmj-text">
+                    Membuka jalan bagi siapa pun yang ingin belajar dan menemukan diri, melalui buku, cerita, dan kebersamaan.
+                </p>
+            </div>
+
+</div>
+<section class="content">
+  <div class="news-updates">
+    <h2>📰 News & Updates</h2>
+    <div id="news-list"></div>
+  </div>
+
+  <div class="announcements">
+    <h2>📢 Pengumuman</h2>
+    <div id="announcement-list"></div>
+  </div>
+</section>
+
+</div>
+<!-- Footer -->
+  <footer>
+    <p>Jl. Tentara Pelajar No. 2, Salatiga - (0298) 123456 - Email: library@uin-salatiga.ac.id</p>
+    <p>© Hak Cipta 2022 - Perpustakaan Universitas Islam Negeri Salatiga</p>
+  </footer>
+  
+</body>
+</html>
